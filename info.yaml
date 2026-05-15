@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
-  title:        "bandgap"      # Project title
-  author:       "Ramon and jeison and Camilo"      # Your name
+  title:        "Onchip-UIS 3-bit Trimmed 1.2V BandGap"      # Project title
+  author:       "Jeison Acevedo and Ramon Sarmiento and Camilo Estevez"      # Your name
   discord:      "zhord0326"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "badgap timmeada"      # One line description of what your project does
   language:     "Analog" # other examples include Verilog, Amaranth, VHDL, etc
